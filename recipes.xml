@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RECIPES>
+  <RECIPE>
+    <INDEX>1</INDEX>
+    <NAME>Toast</NAME>
+    <CATEGORY>Appetizer</CATEGORY>
+    <INSTRUCTION>Put a slice of cheese between two slices of bread and heat them on the pan.</INSTRUCTION>
+    <INGREDIENTS>
+      <INDEX>1</INDEX>
+      <NAME>Bread</NAME>
+      <QUANTITY>2</QUANTITY>
+      <UOM>slices</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>2</INDEX>
+      <NAME>Cheese</NAME>
+      <QUANTITY>1</QUANTITY>
+      <UOM>slice</UOM>
+    </INGREDIENTS>
+  </RECIPE>
+  <RECIPE>
+    <INDEX>2</INDEX>
+    <NAME>Teriyaki Salmon</NAME>
+    <CATEGORY>Main Dish</CATEGORY>
+    <INSTRUCTION>Wash the fish and cut it in small pieces. Make the sauce by mixing all the remaining ingredients.</INSTRUCTION>
+    <INGREDIENTS>
+      <INDEX>1</INDEX>
+      <NAME>Chilly</NAME>
+      <QUANTITY>4</QUANTITY>
+      <UOM>pieces</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>2</INDEX>
+      <NAME>Honey</NAME>
+      <QUANTITY>2</QUANTITY>
+      <UOM>spoons</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>3</INDEX>
+      <NAME>Garlic</NAME>
+      <QUANTITY>3</QUANTITY>
+      <UOM>pieces</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>4</INDEX>
+      <NAME>Soy sauce</NAME>
+      <QUANTITY>2</QUANTITY>
+      <UOM>spoons</UOM>
+    </INGREDIENTS>
+  </RECIPE>
+  <RECIPE>
+    <INDEX>3</INDEX>
+    <NAME>Cookies</NAME>
+    <CATEGORY>Sweets</CATEGORY>
+    <INSTRUCTION>Firstly mix butter with sugar, then add all dry ingredients, at the end add eggs. Form cookies into small balls. Bake for 15 minutes at 250 C.</INSTRUCTION>
+    <INGREDIENTS>
+      <INDEX>1</INDEX>
+      <NAME>Flour</NAME>
+      <QUANTITY>1</QUANTITY>
+      <UOM>cup</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>2</INDEX>
+      <NAME>Butter</NAME>
+      <QUANTITY>250</QUANTITY>
+      <UOM>gram</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>3</INDEX>
+      <NAME>Sugar</NAME>
+      <QUANTITY>200</QUANTITY>
+      <UOM>gram</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>4</INDEX>
+      <NAME>Baking powder</NAME>
+      <QUANTITY>0.5</QUANTITY>
+      <UOM>spoon</UOM>
+    </INGREDIENTS>
+    <INGREDIENTS>
+      <INDEX>5</INDEX>
+      <NAME>Eggs</NAME>
+      <QUANTITY>2</QUANTITY>
+      <UOM></UOM>
+    </INGREDIENTS>
+  </RECIPE>
+</RECIPES>
